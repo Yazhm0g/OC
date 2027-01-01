@@ -1,0 +1,55 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: #e9ecf8;
+  color: #1c1a3a;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+  line-height: 1.6;
+}
+
+header, main { max-width: 960px; margin: 0 auto; padding: 1.2rem; }
+
+header { display: flex; justify-content: space-between; align-items: center; }
+nav { display: flex; gap: 1.5rem; }
+a { color: inherit; }
+.logo { font: bold 1.6rem Georgia, serif; text-decoration: none; }
+
+.accueil { padding: 4rem 0; max-width: 620px; }
+h1 { font: clamp(2rem, 6vw, 3.4rem)/1.15 Georgia, serif; margin-bottom: 1rem; }
+h2 { font-family: Georgia, serif; margin-bottom: 1rem; }
+
+.bouton {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: .8rem 1.6rem;
+  background: #3b2fa0;
+  color: #fff;
+  border-radius: 999px;
+  text-decoration: none;
+}
+
+.galerie {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.2rem;
+}
+
+.oc {
+  background: var(--fond);
+  color: var(--texte);
+  padding: 1rem;
+  border-radius: 120px 120px 12px 12px;
+  text-align: center;
+  text-decoration: none;
+}
+
+.portrait {
+  aspect-ratio: 3 / 4;
+  display: grid;
+  place-items: center;
+  border: 2px dashed currentColor;
+  border-radius: 110px 110px 8px 8px;
+  margin-bottom: .8rem;
+}
+
+a:focus-visible { outline: 3px solid #e0a100; outline-offset: 3px; }
